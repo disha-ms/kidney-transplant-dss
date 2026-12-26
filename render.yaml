@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: kidney-transplant-dss
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: kidney-transplant-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:////var/data/kidney_transplant.db
+      - key: KNOWLEDGE_BASE_DIR
+        value: /app/knowledge_base
+      - key: VECTOR_STORE_DIR
+        value: /var/data/vector_store

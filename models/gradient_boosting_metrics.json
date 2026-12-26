@@ -1,0 +1,89 @@
+{
+    "accuracy": 0.939,
+    "precision": 0.9841,
+    "recall_sensitivity": 0.9035,
+    "specificity": 0.9823,
+    "f1_score": 0.9421,
+    "auroc": 0.9756,
+    "brier_score": 0.0489,
+    "optimal_threshold": 0.45,
+    "youden_j_index": 0.8926,
+    "confusion_matrix": {
+        "true_negative": 443,
+        "false_positive": 8,
+        "false_negative": 53,
+        "true_positive": 496,
+        "matrix": [
+            [
+                443,
+                8
+            ],
+            [
+                53,
+                496
+            ]
+        ]
+    },
+    "calibration_bins": [
+        {
+            "bin": "[0.0-0.1]",
+            "mean_pred": 0.0417,
+            "empirical_rate": 0.0279,
+            "count": 287
+        },
+        {
+            "bin": "[0.1-0.2]",
+            "mean_pred": 0.1584,
+            "empirical_rate": 0.2017,
+            "count": 119
+        },
+        {
+            "bin": "[0.2-0.3]",
+            "mean_pred": 0.2365,
+            "empirical_rate": 0.2031,
+            "count": 64
+        },
+        {
+            "bin": "[0.3-0.4]",
+            "mean_pred": 0.3394,
+            "empirical_rate": 0.0625,
+            "count": 16
+        },
+        {
+            "bin": "[0.4-0.5]",
+            "mean_pred": 0.4531,
+            "empirical_rate": 0.7,
+            "count": 10
+        },
+        {
+            "bin": "[0.5-0.6]",
+            "mean_pred": 0.5589,
+            "empirical_rate": 0.75,
+            "count": 12
+        },
+        {
+            "bin": "[0.6-0.7]",
+            "mean_pred": 0.6409,
+            "empirical_rate": 0.6,
+            "count": 5
+        },
+        {
+            "bin": "[0.7-0.8]",
+            "mean_pred": 0.7526,
+            "empirical_rate": 0.7778,
+            "count": 9
+        },
+        {
+            "bin": "[0.8-0.9]",
+            "mean_pred": 0.8447,
+            "empirical_rate": 0.8571,
+            "count": 7
+        },
+        {
+            "bin": "[0.9-1.0]",
+            "mean_pred": 0.9931,
+            "empirical_rate": 1.0,
+            "count": 471
+        }
+    ]
+}

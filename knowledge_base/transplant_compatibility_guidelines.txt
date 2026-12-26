@@ -1,0 +1,57 @@
+=== KIDNEY TRANSPLANTATION COMPATIBILITY AND IMMUNOLOGY GUIDELINES ===
+
+[Section 1: ABO Blood Group Compatibility]
+Blood group compatibility is the first critical immunological barrier in kidney transplantation. Historically, ABO-incompatible (ABOi) transplants were considered absolute contraindications due to hyperacute antibody-mediated rejection triggered by pre-formed isohemagglutinins. In contemporary practice, ABOi transplants are feasible using specialized desensitization protocols (antigen-specific immunoadsorption/plasmapheresis, intravenous immunoglobulin [IVIG], and B-cell depletion via rituximab), though they carry higher baseline immunological risk.
+
+Authoritative Compatibility Rules:
+• Donor O: Universal donor. Compatible with all recipient blood groups (O, A, B, and AB).
+• Donor A: Compatible with Recipient blood groups A and AB.
+• Donor B: Compatible with Recipient blood groups B and AB.
+• Donor AB: Compatible only with Recipient blood group AB (universal recipient).
+
+Rh Factor (D Antigen) Protocol:
+Rh factor incompatibility (e.g., Rh+ donor to Rh- recipient) is NOT a barrier to renal transplantation because Rh carbohydrate antigens are strictly erythroid-restricted and not expressed on vascular endothelial cells of the donor kidney graft.
+
+[Section 2: Human Leukocyte Antigen (HLA) Matching]
+HLA matching minimizes host alloreactive immune responses against donor graft parenchyma. Histocompatibility assessment evaluates 6 core alleles across three primary genetic loci: HLA-A (2 alleles), HLA-B (2 alleles), and HLA-DR (2 alleles). Matching compares donor alleles absent in the recipient.
+
+Mismatch Classification & Risk Stratification:
+• 0/6 Mismatch (0-DR, 0-B, 0-A): Complete zero-mismatch ideal compatibility. Associated with optimal long-term graft survival, minimal rejection rates, and reduced maintenance immunosuppression requirements.
+• 1/6 to 2/6 Mismatch: Low histocompatibility distance. Favorable long-term graft survival with standard immunosuppression.
+• 3/6 to 4/6 Mismatch: Moderate mismatch. Standard clinical risk, successfully managed using standard triple-drug immunosuppressive regimens (calcineurin inhibitor, antimetabolite, and corticosteroid).
+• 5/6 to 6/6 Mismatch: High mismatch. Increased hazard of de novo donor-specific antibody (dnDSA) formation and cellular rejection, warranting vigilant post-transplant therapeutic drug monitoring.
+
+Locus Hierarchy:
+Mismatches at the HLA-DR locus carry the highest clinical penalty for graft loss, as class II antigens stimulate potent helper CD4+ T-cell activation and antibody-mediated rejection cascades.
+
+[Section 3: Percent Reactive Antibody (PRA) Sensitization]
+Percent Reactive Antibody (PRA / cPRA) quantifies circulating pre-formed anti-HLA antibodies in recipient serum against a representative donor pool, reflecting allosensitization from previous transplants, blood transfusions, or pregnancies.
+
+Sensitization Tiers:
+• Low Sensitization (PRA < 20%): Standard immunological risk. Low likelihood of donor-specific antibodies. Standard induction therapy is appropriate.
+• Moderate Sensitization (PRA 20% to 79%): Moderate allosensitization. Enhanced vigilance and solid-phase Single Antigen Bead (SAB) assays required to rule out donor-directed antibodies.
+• High Sensitization (PRA >= 80%): Highly sensitized recipient. High hazard of antibody-mediated rejection (AMR). Requires specialized desensitization, T-cell/B-cell depleting induction (e.g., ATG/thymoglobulin), or allocation via kidney paired exchange programs.
+
+[Section 4: Crossmatching Protocols & Hyperacute Rejection]
+Physical crossmatching evaluates recipient serum directly against donor lymphocytes (T-cells and B-cells) via Complement-Dependent Cytotoxicity (CDC) and Flow Cytometric Crossmatch (FCXM).
+
+Crossmatch Interpretation:
+• Positive Crossmatch (+): Direct laboratory evidence of high-titer donor-specific cytotoxic antibodies (DSA). Constitutes an absolute hard contraindication to standard transplantation due to near-certain hyperacute antibody-mediated rejection and immediate graft thrombosis. Requires immediate cancellation or intensive apheresis desensitization protocols.
+• Negative Crossmatch (-): Confirms absence of detectable cytotoxic antibodies directed against donor lymphocytes. Clear for transplantation to proceed.
+
+[Section 5: Clinical Contraindications and Absolute Exclusions]
+Transplantation must not proceed in the presence of active clinical contraindications that threaten immediate patient survival:
+• Active Systemic Infection: Immediate contraindication (donor or recipient). Immunosuppression under active bacterial, fungal, or untreated viral sepsis results in catastrophic septic shock.
+• Active Malignancy: Absolute exclusion. Systemic immunosuppression impairs host immune surveillance, accelerating tumor proliferation and metastasis. Mandatory recurrence-free waiting period (typically 2 to 5 years depending on cancer staging) is required prior to listing.
+• Severe Untreated Comorbidities: End-stage severe cardiovascular dysfunction, active untreated tuberculosis, or unmanaged symptomatic heart failure preclude operative tolerance.
+
+[Section 6: Cold Ischemia Time & Delayed Graft Function]
+Cold Ischemia Time (CIT) represents the interval between donor organ cold perfusion/cross-clamping and recipient graft vascular reperfusion.
+• Ideal CIT (< 14 hours): Lowest incidence of acute tubular necrosis (ATN) and Delayed Graft Function (DGF).
+• Extended CIT (14 to 24 hours): Progressive ischemic injury. Associated with increased reperfusion oxidative stress and moderate risk of DGF.
+• Prolonged CIT (> 24 hours): Significant risk factor for delayed graft function, primary non-function, and early allograft injury. Requires close postoperative creatinine surveillance.
+
+[Section 7: KDPI / KDRI and EPTS Longevity Matching]
+The UNOS 20/20 allocation guideline pairs donor kidney longevity (Kidney Donor Profile Index, KDPI) with recipient estimated survival (Estimated Post-Transplant Survival, EPTS):
+• High-Longevity Alignment: Organs with KDPI <= 20% represent the highest-quality allografts and are prioritized for candidates with EPTS <= 20% (candidates with the longest predicted survival) to maximize total life-years gained.
+• Expanded Criteria Alignment: High-KDPI organs (> 85%) are matched to older or clinically frail candidates to reduce waiting list mortality while avoiding underutilization of donor organs.
