@@ -2,7 +2,7 @@ import os
 import logging
 from fastapi import FastAPI, Depends, HTTPException, Request, status
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pathlib import Path
@@ -61,6 +61,9 @@ async def value_error_handler(request: Request, exc: ValueError):
 
 @app.get("/")
 def root():
+    frontend_index = Path(__file__).resolve().parent.parent.parent / "frontend" / "dist" / "index.html"
+    if frontend_index.exists():
+        return FileResponse(frontend_index)
     return {
         "message": "Kidney Transplant Decision Support System API",
         "docs": "/docs",
