@@ -5,8 +5,11 @@ from typing import List, Dict, Any, Tuple
 
 # We try to import sentence-transformers for deep embeddings. If missing, we fall back to TF-IDF.
 try:
-    from sentence_transformers import SentenceTransformer
-    HAS_SENTENCE_TRANSFORMERS = True
+    if os.getenv("DISABLE_SENTENCE_TRANSFORMERS", "").strip().lower() in ("1", "true", "yes"):
+        HAS_SENTENCE_TRANSFORMERS = False
+    else:
+        from sentence_transformers import SentenceTransformer
+        HAS_SENTENCE_TRANSFORMERS = True
 except ImportError:
     HAS_SENTENCE_TRANSFORMERS = False
 

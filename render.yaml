@@ -11,3 +11,5 @@ services:
         value: /app/knowledge_base
       - key: VECTOR_STORE_DIR
         value: /app/vector_store
+      - key: DISABLE_SENTENCE_TRANSFORMERS
+        value: "true"
